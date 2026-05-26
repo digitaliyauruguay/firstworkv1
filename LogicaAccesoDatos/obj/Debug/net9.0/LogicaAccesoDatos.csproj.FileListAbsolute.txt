@@ -1,0 +1,17 @@
+C:\FirstWork\LogicaAccesoDatos\bin\Debug\net9.0\LogicaAccesoDatos.deps.json
+C:\FirstWork\LogicaAccesoDatos\bin\Debug\net9.0\LogicaAccesoDatos.runtimeconfig.json
+C:\FirstWork\LogicaAccesoDatos\bin\Debug\net9.0\LogicaAccesoDatos.dll
+C:\FirstWork\LogicaAccesoDatos\bin\Debug\net9.0\LogicaAccesoDatos.pdb
+C:\FirstWork\LogicaAccesoDatos\bin\Debug\net9.0\LogicaNegocio.dll
+C:\FirstWork\LogicaAccesoDatos\bin\Debug\net9.0\LogicaNegocio.pdb
+C:\FirstWork\LogicaAccesoDatos\obj\Debug\net9.0\LogicaAccesoDatos.csproj.AssemblyReference.cache
+C:\FirstWork\LogicaAccesoDatos\obj\Debug\net9.0\LogicaAccesoDatos.GeneratedMSBuildEditorConfig.editorconfig
+C:\FirstWork\LogicaAccesoDatos\obj\Debug\net9.0\LogicaAccesoDatos.AssemblyInfoInputs.cache
+C:\FirstWork\LogicaAccesoDatos\obj\Debug\net9.0\LogicaAccesoDatos.AssemblyInfo.cs
+C:\FirstWork\LogicaAccesoDatos\obj\Debug\net9.0\LogicaAccesoDatos.csproj.CoreCompileInputs.cache
+C:\FirstWork\LogicaAccesoDatos\obj\Debug\net9.0\LogicaAc.5A0EF2D8.Up2Date
+C:\FirstWork\LogicaAccesoDatos\obj\Debug\net9.0\LogicaAccesoDatos.dll
+C:\FirstWork\LogicaAccesoDatos\obj\Debug\net9.0\refint\LogicaAccesoDatos.dll
+C:\FirstWork\LogicaAccesoDatos\obj\Debug\net9.0\LogicaAccesoDatos.pdb
+C:\FirstWork\LogicaAccesoDatos\obj\Debug\net9.0\LogicaAccesoDatos.genruntimeconfig.cache
+C:\FirstWork\LogicaAccesoDatos\obj\Debug\net9.0\ref\LogicaAccesoDatos.dll

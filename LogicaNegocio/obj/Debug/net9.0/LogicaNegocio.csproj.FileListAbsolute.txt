@@ -1,0 +1,12 @@
+C:\FirstWork\LogicaNegocio\bin\Debug\net9.0\LogicaNegocio.deps.json
+C:\FirstWork\LogicaNegocio\bin\Debug\net9.0\LogicaNegocio.dll
+C:\FirstWork\LogicaNegocio\bin\Debug\net9.0\LogicaNegocio.pdb
+C:\FirstWork\LogicaNegocio\obj\Debug\net9.0\LogicaNegocio.csproj.AssemblyReference.cache
+C:\FirstWork\LogicaNegocio\obj\Debug\net9.0\LogicaNegocio.GeneratedMSBuildEditorConfig.editorconfig
+C:\FirstWork\LogicaNegocio\obj\Debug\net9.0\LogicaNegocio.AssemblyInfoInputs.cache
+C:\FirstWork\LogicaNegocio\obj\Debug\net9.0\LogicaNegocio.AssemblyInfo.cs
+C:\FirstWork\LogicaNegocio\obj\Debug\net9.0\LogicaNegocio.csproj.CoreCompileInputs.cache
+C:\FirstWork\LogicaNegocio\obj\Debug\net9.0\LogicaNegocio.dll
+C:\FirstWork\LogicaNegocio\obj\Debug\net9.0\refint\LogicaNegocio.dll
+C:\FirstWork\LogicaNegocio\obj\Debug\net9.0\LogicaNegocio.pdb
+C:\FirstWork\LogicaNegocio\obj\Debug\net9.0\ref\LogicaNegocio.dll

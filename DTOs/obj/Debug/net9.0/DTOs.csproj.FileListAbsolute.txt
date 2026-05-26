@@ -1,0 +1,15 @@
+C:\FirstWork\DTOs\bin\Debug\net9.0\DTOs.deps.json
+C:\FirstWork\DTOs\bin\Debug\net9.0\DTOs.dll
+C:\FirstWork\DTOs\bin\Debug\net9.0\DTOs.pdb
+C:\FirstWork\DTOs\bin\Debug\net9.0\LogicaNegocio.dll
+C:\FirstWork\DTOs\bin\Debug\net9.0\LogicaNegocio.pdb
+C:\FirstWork\DTOs\obj\Debug\net9.0\DTOs.csproj.AssemblyReference.cache
+C:\FirstWork\DTOs\obj\Debug\net9.0\DTOs.GeneratedMSBuildEditorConfig.editorconfig
+C:\FirstWork\DTOs\obj\Debug\net9.0\DTOs.AssemblyInfoInputs.cache
+C:\FirstWork\DTOs\obj\Debug\net9.0\DTOs.AssemblyInfo.cs
+C:\FirstWork\DTOs\obj\Debug\net9.0\DTOs.csproj.CoreCompileInputs.cache
+C:\FirstWork\DTOs\obj\Debug\net9.0\DTOs.csproj.Up2Date
+C:\FirstWork\DTOs\obj\Debug\net9.0\DTOs.dll
+C:\FirstWork\DTOs\obj\Debug\net9.0\refint\DTOs.dll
+C:\FirstWork\DTOs\obj\Debug\net9.0\DTOs.pdb
+C:\FirstWork\DTOs\obj\Debug\net9.0\ref\DTOs.dll
